@@ -1,0 +1,171 @@
+   *{
+    margin: 0;
+   }
+   header{
+    background-color: black;
+    color: white; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    position:relative;
+}
+
+#barra {
+    border-bottom: 3px solid gray;
+    
+    position:relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.itens {
+    width: 85px;
+    height: 85px;
+    display: flex;
+    justify-content: end;
+}
+#mostrar {
+    position: absolute;
+    top: 200px;
+} 
+
+.mostrarm {
+    border-bottom: 5px solid black;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: transparent;
+    cursor: pointer;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+#esquerda {
+     position: absolute;
+    left: 0;
+    font-size: 60px;
+    top: 10%;
+  
+    
+     }
+ #div1 {
+    position: absolute;
+    top: 225px;
+    border-bottom: 5px solid gray;
+    width: 273px;
+    left: 5%;
+    animation: fadeIn 2s ease-in-out forwards;
+    opacity: 0;
+}
+.cinza {
+    color: gray;
+    font-size: 30px;
+    margin-bottom: 3px;
+    margin-top: 1px;
+    
+ }
+#texto{
+ position: absolute;
+    left: 1%;
+    font-size: 60px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+#barrac{
+ position: absolute;
+ top: 10%;
+    left: 68%;
+    width: 216px;
+    height: 38px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+#ex{
+ position: absolute;
+ top: 18%;
+    left: 80%;
+    width: 20px;
+    height: 20px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+#filtrar{
+position: absolute;
+
+left: 95%;
+font-size: 20px;
+color: black;
+padding: 10px;
+}
+#perfume1{
+ position: absolute;
+
+ top: 34%;
+    left: 10%;
+    width: 325px;
+    height: 400px;
+}
+
+#perfume2{
+ position: absolute;
+ top: 34%;
+    left: 40%;
+    width: 325px;
+    height: 400px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+#perfume3{
+ position: absolute;
+ top: 34%;
+    left: 70%;
+    width: 325px;
+    height: 400px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+#preco3{
+   position: absolute;
+ top: 97%;
+    left: 75%;
+    text-align: center;
+}
+#preco2{
+   position: absolute;
+ top: 97%;
+    left: 47%;
+    text-align: center;
+}
+#preco1{
+position: absolute;
+ top: 97%;
+    left: 18%;
+    text-align: center;
+ }
+ #batom1{
+
+font-style: initial;
+position: absolute;
+top: 19%;
+left: 10%;
+text-decoration: none;
+color: black;
+font-weight: bold;
+ }
+#blush1{
+position: absolute;
+top: 19% ;
+left: 18%;
+text-decoration: none;
+color: black;
+font-weight: bold;
+}

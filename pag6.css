@@ -1,0 +1,105 @@
+.header1 {
+    background-color: rgb(0, 0, 0);
+    color: white; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+#barra {
+    border-bottom: 3px solid gray;
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    height: 100px;
+    z-index: 10;
+}
+
+.itens {
+    width: 90px;
+    height: 90px;
+    display: flex;
+    justify-content: end;
+    position: relative;
+}
+#mostrar {
+    position: absolute;
+    top: 200px;
+} 
+
+.mostrarm {
+    border-bottom: 5px solid black;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: transparent;
+    cursor: pointer;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+#esquerda {
+     position: relative;
+    font-size: 90px;
+    right: 70%;
+
+     }
+ #div1 {
+    position: absolute;
+    top: 200px;
+    border-bottom: 5px solid gray;
+    width: 273px;
+    left: 5%;
+    animation: fadeIn 2s ease-in-out forwards;
+    opacity: 0;
+}
+.cinza {
+    color: gray;
+    font-size: 30px;
+    margin-bottom: 3px;
+    margin-top: 1px;
+    
+ }
+#texto{
+ position: absolute;
+    left: 1%;
+    font-size: 60px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.fundo{
+position: relative;
+width: 100%;
+height: 85vh;
+}
+#rosto{
+position: absolute;
+top: 100%;
+left: 0%;
+width: 600px;
+height: 500px;
+}
+
+#header {
+    position: relative; 
+}
+
+* {
+    margin: 0;
+}
+.header2 {
+    position: relative; 
+        border-bottom: 5px solid gray;
+}
+
+#tithead {
+    font-size: 50px;
+}

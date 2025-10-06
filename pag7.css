@@ -1,0 +1,268 @@
+header {
+    background-color: black;
+    color: white; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+#barra {
+    border-bottom: 3px solid gray;
+    top: 100px;
+    position: absolute;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.itens {
+    width: 85px;
+    height: 85px;
+    display: flex;
+    justify-content: end;
+}
+#mostrar {
+    position: absolute;
+    top: 200px;
+} 
+
+.mostrarm {
+    border-bottom: 5px solid black;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: transparent;
+    cursor: pointer;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+#esquerda {
+     position: absolute;
+    left: -0%;
+    font-size: 60px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+     }
+
+.cinza {
+    color: gray;
+    font-size: 30px;
+    margin-bottom: 3px;
+    margin-top: 1px;
+    
+ }
+#texto{
+ position: absolute;
+    left: 1%;
+    font-size: 60px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+#barrac{
+ position: absolute;
+ top: 10%;
+    left: 68%;
+    width: 216px;
+    height: 38px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+#ex{
+ position: absolute;
+ top: 18%;
+    left: 80%;
+    width: 20px;
+    height: 20px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+#blush{
+position: absolute;
+top: 27%;
+left: 0%;
+width: 545px;
+height: 605px;
+}
+#dior{
+ font-size: 31px;
+    font-family: Arial, sans-serif;
+    max-width: 400px;
+    line-height: 1.3;
+    color: black;
+    right: 30%;
+    position: absolute;
+    top: 40%;
+    text-align: center;
+ }
+ #estrela{
+position: absolute;
+top: 350%;
+right: 48%;
+width: 30px;
+height: 31px;
+}
+#estrela2{
+position: absolute;
+top: 350%;
+right: 46%;
+width: 30px;
+height: 31px;
+ }
+ #estrela3{
+position: absolute;
+top: 350%;
+right: 44%;
+width: 30px;
+height: 31px;
+ }
+ #estrela4{
+position: absolute;
+top: 350%;
+right: 42%;
+width: 30px;
+height: 31px;
+ }
+ #estrela5{
+position: absolute;
+top: 350%;
+right: 40%;
+width: 30px;
+height: 31px;
+ }
+#cor1{
+position: absolute;
+top: 600%;
+right: 50%;
+width: 30px;
+height: 31px;
+ }
+ #cor2{
+position: absolute;
+top: 600%;
+right: 47%;
+width: 30px;
+height: 31px;
+ }
+ #cor3{
+position: absolute;
+top: 600%;
+right: 44%;
+width: 30px;
+height: 31px;
+ }
+ #cor4{
+position: absolute;
+top: 602%;
+right: 41%;
+width: 30px;
+height: 31px;
+ }
+ #cor5{
+position: absolute;
+top: 600%;
+right: 38%;
+width: 30px;
+height: 31px;
+ }
+ #cor6{
+position: absolute;
+top: 600%;
+right: 35%;
+width: 30px;
+height: 31px;
+ }
+ #cor1:hover,
+#cor2:hover,
+#cor3:hover,
+#cor4:hover,
+#cor5:hover,
+#cor6:hover {
+    transform: scale(1.2);
+    transition: transform 0.3s ease;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    cursor: pointer; 
+}
+#avaliacoes{
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    max-width: 400px;
+    line-height: 1.3;
+    color: rgb(51, 50, 50);
+    right: 30%;
+    position: absolute;
+    top: 55%;
+    text-align: center;
+
+
+}
+#rose{
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    max-width: 400px;
+    line-height: 1.3;
+    color: black;
+    right: 40%;
+    position: absolute;
+    top: 77%;
+    text-align: center;
+}
+#preto{
+position: absolute;
+top: 260%;
+width: 210px;
+height: 70px;
+right: 5%;
+}
+#cinza{
+position: absolute;
+top: 430%;
+width: 250px;
+height: 100px;
+right: 4%;
+}
+#comprar{
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    max-width: 400px;
+    line-height: 1.3;
+    color: rgb(255, 255, 255);
+    right: 8%;
+    position: absolute;
+    top: 46%;
+    text-align: center;
+
+
+}
+#preco{
+font-size: 20px;
+    font-family: Arial, sans-serif;
+    max-width: 400px;
+    line-height: 1.3;
+    color: rgb(133, 129, 129);
+    right: 8%;
+    position: absolute;
+    top: 57%;
+    text-align: center;
+
+}
+#lista{
+font-size: 12px;
+    font-family: Arial, sans-serif;
+    max-width: 400px;
+    line-height: 1.3;
+    color: rgb(0, 0, 0);
+    right: 4%;
+    position: absolute;
+    top: 70%;
+    text-align: center;
+
+}
